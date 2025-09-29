@@ -19,7 +19,7 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
         'NAME': 'dbcrocan',
-        'USER': 'tanque',
+        'USER': 'postgres',
         'PASSWORD': '<removed>',
         'HOST': 'localhost',  # o IP del servidor
         'PORT': '5432',        # Puerto por defecto de PostgreSQL
