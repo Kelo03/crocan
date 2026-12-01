@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+my_env*/
+
+# Variables de entorno (claves y contraseñas)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Bases de datos locales
+*.sqlite3
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

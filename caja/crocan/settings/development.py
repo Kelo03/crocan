@@ -1,4 +1,5 @@
 from .base import *
+from decouple import config
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -18,11 +19,11 @@ ALLOWED_HOSTS = []
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'dbcrocan',
-        'USER': 'postgres',
-        'PASSWORD': '<removed>',
-        'HOST': 'localhost',  # o IP del servidor
-        'PORT': '5432',        # Puerto por defecto de PostgreSQL
+        'NAME': config('DB_NAME', default='dbcrocan'),
+        'USER': config('DB_USER', default='postgres'),
+        'PASSWORD': config('DB_PASSWORD'),
+        'HOST': config('DB_HOST', default='localhost'),
+        'PORT': config('DB_PORT', default='5432'),
     }
 }
 

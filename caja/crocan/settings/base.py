@@ -13,6 +13,7 @@ https://docs.djangoproject.com/en/4.2/ref/settings/
 from pathlib import Path
 import sys
 import os
+from decouple import config
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
@@ -21,7 +22,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent.parent
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = '<removed>'
+SECRET_KEY = config('SECRET_KEY')
 
 
 
@@ -118,6 +119,9 @@ USE_TZ = True
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-# Agregar CROCANWEB al path
-CROCANWEB_PATH = os.path.join(BASE_DIR, '..', 'Crocanweb')
-sys.path.insert(0, CROCANWEB_PATH)
+# La caja reutiliza la app de usuarios (socios) del Club Crocan,
+# que está en la carpeta hermana club/ de este mismo repositorio.
+# Se agrega al final del path para que la caja use primero sus propias apps
+# (products y cart, que tienen las migraciones) y tome de club/ solo users.
+CLUB_PATH = BASE_DIR.parent / 'club'
+sys.path.append(str(CLUB_PATH))
