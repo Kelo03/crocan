@@ -88,8 +88,8 @@ En desarrollo, los emails de recuperación de contraseña se muestran en la cons
 
 Las dos usan la misma base de datos. Los socios (`club/applications/users`) son el modelo de usuario de ambas: la caja los importa desde la carpeta `club/` para identificar al socio por DNI y sumarle puntos. El club lee los pedidos que registra la caja para mostrar el historial de cada socio.
 
-## Equipo
+## Mi participación
 
-Proyecto académico del Grupo 03 de Ingeniería de Software 2 (2025). El código fue desarrollado por **Ezequiel Balcarce** y **Santiago Martínez**. El diseño, la planificación con Scrum y el plan de pruebas se hicieron con todo el grupo: Camila Laura, Bruno Vargas y Walter Yevara.
+Proyecto grupal de la materia. En el código desarrollé principalmente el carrito de compras, el registro de pedidos con su comprobante, las compras de socios con acumulación de puntos y buena parte de la interfaz. En el equipo Scrum fui Product Owner. El resto de las funcionalidades las desarrollaron otros integrantes del equipo.
 
 Este repositorio une los dos repositorios originales (club y caja) conservando su historial de commits.
